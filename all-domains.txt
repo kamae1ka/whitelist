@@ -1,6 +1,7 @@
 *.ai.google.dev
 *.aistudio.google.com
 *.antigravity-unleash.goog
+*.antigravity.goog
 *.antigravity.google
 *.antigravity.googleapis.com
 *.bard.google.com
@@ -105,8 +106,10 @@ alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
 antigravity-pa.googleapis.com
 antigravity-unleash.goog
+antigravity.goog
 antigravity.google
 antigravity.googleapis.com
+auth.cloud.goog
 bard.google.com
 billing.tel-kom.ru
 block.io
@@ -117,6 +120,7 @@ cdninstagram.com
 chain.so
 chat.com
 chatgpt.com
+cloudcode-pa.googleapis.com
 cms-twdigitalassets.com
 comments.app
 contest.com
@@ -124,6 +128,7 @@ cursor-cdn.com
 cursor.com
 cursor.sh
 cursorapi.com
+daily-cloudcode-pa.googleapis.com
 deepmind.com
 deepmind.google
 docker.com
@@ -152,6 +157,7 @@ googlevideo.com
 graph.org
 hangouts.googleapis.com
 hydra.sh
+identitytoolkit.googleapis.com
 ig.me
 instagr.am
 instagram.com
@@ -170,6 +176,7 @@ miro.com
 mydoge.com
 oaistatic.com
 oaiusercontent.com
+oauth2.googleapis.com
 ocul.us
 oculus.com
 oculuscdn.com
@@ -183,10 +190,13 @@ reactor.cc
 rutracker.net
 rutracker.org
 rutrk.org
+securetoken.googleapis.com
 sochain.com
 sora.com
 static.cloudflareinsights.com
 static.rutracker.cc
+storage.googleapis.com
+sts.googleapis.com
 stun.l.google.com
 stun1.l.google.com
 stun2.l.google.com
@@ -228,6 +238,7 @@ whatsapp.biz
 whatsapp.com
 whatsapp.net
 workplace.com
+www.googleapis.com
 x.com
 youtu.be
 youtube-nocookie.com
