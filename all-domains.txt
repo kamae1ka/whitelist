@@ -102,6 +102,7 @@ ads-twitter.com
 ai.com
 ai.google.dev
 ai.studio
+aicode.googleapis.com
 aisandbox-pa.googleapis.com
 aistudio.google.com
 alkalicore-pa.clients6.google.com
@@ -165,6 +166,7 @@ ig.me
 instagr.am
 instagram.com
 jtvnw.net
+lh3.googleusercontent.com
 litecoinpool.org
 live-video.net
 login.google.com
@@ -189,6 +191,7 @@ oculusvr.com
 ogs.google.com
 openai.com
 periscope.tv
+play.googleapis.com
 proactivebackend-pa.googleapis.com
 pscp.tv
 quiz.directory
@@ -198,6 +201,7 @@ rutracker.org
 rutrk.org
 securetoken.googleapis.com
 sochain.com
+socialuserlocation.googleapis.com
 sora.com
 ssl.gstatic.com
 static.cloudflareinsights.com
