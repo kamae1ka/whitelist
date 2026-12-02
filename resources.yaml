@@ -232,6 +232,14 @@ app:
       - sts.googleapis.com
       - storage.googleapis.com
       - auth.cloud.goog
+      - accounts.google.com
+      - accounts.googleusercontent.com
+      - myaccount.google.com
+      - login.google.com
+      - ogs.google.com
+      - www.gstatic.com
+      - ssl.gstatic.com
+      - clients6.google.com
       - "*.run.app"
       - "*.antigravity.google"
       - "*.antigravity.goog"
