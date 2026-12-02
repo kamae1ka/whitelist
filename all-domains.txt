@@ -94,8 +94,10 @@
 *.ytimg.com
 accountkit.com
 accounts-cctld.l.google.com
+accounts.google.com
 accounts.google.nl
 accounts.google.ru
+accounts.googleusercontent.com
 ads-twitter.com
 ai.com
 ai.google.dev
@@ -120,6 +122,7 @@ cdninstagram.com
 chain.so
 chat.com
 chatgpt.com
+clients6.google.com
 cloudcode-pa.googleapis.com
 cms-twdigitalassets.com
 comments.app
@@ -164,6 +167,7 @@ instagram.com
 jtvnw.net
 litecoinpool.org
 live-video.net
+login.google.com
 m.me
 makersuite.google.com
 meet.google.com
@@ -173,6 +177,7 @@ messenger.com
 meta.ai
 meta.com
 miro.com
+myaccount.google.com
 mydoge.com
 oaistatic.com
 oaiusercontent.com
@@ -181,6 +186,7 @@ ocul.us
 oculus.com
 oculuscdn.com
 oculusvr.com
+ogs.google.com
 openai.com
 periscope.tv
 proactivebackend-pa.googleapis.com
@@ -193,6 +199,7 @@ rutrk.org
 securetoken.googleapis.com
 sochain.com
 sora.com
+ssl.gstatic.com
 static.cloudflareinsights.com
 static.rutracker.cc
 storage.googleapis.com
@@ -239,6 +246,7 @@ whatsapp.com
 whatsapp.net
 workplace.com
 www.googleapis.com
+www.gstatic.com
 x.com
 youtu.be
 youtube-nocookie.com
