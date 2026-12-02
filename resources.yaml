@@ -219,11 +219,22 @@ app:
   antigravity:
     domains:
       - antigravity.google
+      - antigravity.goog
       - antigravity.googleapis.com
       - antigravity-pa.googleapis.com
       - antigravity-unleash.goog
+      - daily-cloudcode-pa.googleapis.com
+      - cloudcode-pa.googleapis.com
+      - identitytoolkit.googleapis.com
+      - securetoken.googleapis.com
+      - oauth2.googleapis.com
+      - www.googleapis.com
+      - sts.googleapis.com
+      - storage.googleapis.com
+      - auth.cloud.goog
       - "*.run.app"
       - "*.antigravity.google"
+      - "*.antigravity.goog"
       - "*.antigravity.googleapis.com"
       - "*.antigravity-unleash.goog"
   chatgpt:
