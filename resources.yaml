@@ -224,6 +224,10 @@ app:
       - antigravity-pa.googleapis.com
       - antigravity-unleash.goog
       - daily-cloudcode-pa.googleapis.com
+      - aicode.googleapis.com
+      - socialuserlocation.googleapis.com
+      - play.googleapis.com
+      - lh3.googleusercontent.com
       - cloudcode-pa.googleapis.com
       - identitytoolkit.googleapis.com
       - securetoken.googleapis.com
