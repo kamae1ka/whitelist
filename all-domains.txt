@@ -8,6 +8,7 @@
 *.block.io
 *.blockchair.com
 *.blockcypher.com
+*.brawlstars.com
 *.cdn-telegram.org
 *.cdninstagram.com
 *.chain.so
@@ -118,6 +119,7 @@ billing.tel-kom.ru
 block.io
 blockchair.com
 blockcypher.com
+brawlstars.com
 cdn-telegram.org
 cdninstagram.com
 chain.so
