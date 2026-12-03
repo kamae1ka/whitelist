@@ -307,3 +307,10 @@ app:
       - "*.blockcypher.com"
       - blockchair.com
       - "*.blockchair.com"
+  brawlstars:
+    # Supercell Oy (AS212916): игровые серверы Brawl Stars + API/сайт
+    domains:
+      - brawlstars.com
+      - "*.brawlstars.com"
+    hosts:
+      - 5.180.72.0/22
