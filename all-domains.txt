@@ -1,5 +1,6 @@
 *.ai.google.dev
 *.aistudio.google.com
+*.anthropic.com
 *.antigravity-unleash.goog
 *.antigravity.goog
 *.antigravity.google
@@ -13,6 +14,9 @@
 *.cdninstagram.com
 *.chain.so
 *.chatgpt.com
+*.claude.ai
+*.claude.com
+*.claudeusercontent.com
 *.cursor-cdn.com
 *.cursor.com
 *.cursor.sh
@@ -108,6 +112,7 @@ aisandbox-pa.googleapis.com
 aistudio.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
+anthropic.com
 antigravity-pa.googleapis.com
 antigravity-unleash.goog
 antigravity.goog
@@ -125,6 +130,9 @@ cdninstagram.com
 chain.so
 chat.com
 chatgpt.com
+claude.ai
+claude.com
+claudeusercontent.com
 clients6.google.com
 cloudcode-pa.googleapis.com
 cms-twdigitalassets.com
