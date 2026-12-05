@@ -314,3 +314,14 @@ app:
       - "*.brawlstars.com"
     hosts:
       - 5.180.72.0/22
+  claude:
+    # Anthropic Claude: веб-приложение, API, консоль, артефакты
+    domains:
+      - claude.ai
+      - "*.claude.ai"
+      - claude.com
+      - "*.claude.com"
+      - claudeusercontent.com
+      - "*.claudeusercontent.com"
+      - anthropic.com
+      - "*.anthropic.com"
