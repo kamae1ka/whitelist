@@ -48,6 +48,7 @@
 *.jtvnw.net
 *.litecoinpool.org
 *.live-video.net
+*.lu4.org
 *.makersuite.google.com
 *.meet.google.com
 *.messenger.com
@@ -180,6 +181,7 @@ lh3.googleusercontent.com
 litecoinpool.org
 live-video.net
 login.google.com
+lu4.org
 m.me
 makersuite.google.com
 meet.google.com
