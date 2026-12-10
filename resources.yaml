@@ -325,3 +325,8 @@ app:
       - "*.claudeusercontent.com"
       - anthropic.com
       - "*.anthropic.com"
+  lu4:
+    # LU4 / Lineage 2 MMORPG: сайт, аккаунт, игровые поддомены
+    domains:
+      - lu4.org
+      - "*.lu4.org"
