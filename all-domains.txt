@@ -69,6 +69,7 @@
 *.rutrk.org
 *.sochain.com
 *.sora.com
+*.subq.ai
 *.t.me
 *.tdesktop.com
 *.teamwork.com
@@ -225,6 +226,7 @@ stun1.l.google.com
 stun2.l.google.com
 stun3.l.google.com
 stun4.l.google.com
+subq.ai
 t.co
 t.me
 tdesktop.com
