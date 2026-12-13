@@ -335,3 +335,8 @@ app:
     domains:
       - subq.ai
       - "*.subq.ai"
+  opencode:
+    # OpenCode IDE: auth/console/catalog; provider APIs — отдельные группы
+    domains:
+      - opencode.ai
+      - "*.opencode.ai"
