@@ -330,3 +330,8 @@ app:
     domains:
       - lu4.org
       - "*.lu4.org"
+  subq:
+    # SubQ: console/docs/api отдают 403 из РФ, через wg0/wg1 — 200
+    domains:
+      - subq.ai
+      - "*.subq.ai"
