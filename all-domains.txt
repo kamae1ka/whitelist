@@ -60,6 +60,7 @@
 *.oculus.com
 *.oculuscdn.com
 *.openai.com
+*.opencode.ai
 *.periscope.tv
 *.pscp.tv
 *.reactor.cc
@@ -203,6 +204,7 @@ oculuscdn.com
 oculusvr.com
 ogs.google.com
 openai.com
+opencode.ai
 periscope.tv
 play.googleapis.com
 proactivebackend-pa.googleapis.com
