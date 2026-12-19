@@ -340,3 +340,26 @@ app:
     domains:
       - opencode.ai
       - "*.opencode.ai"
+  discord:
+    # Discord: web/gateway/CDN/voice signaling; direct timeouts, via wg0 — 200
+    domains:
+      - discord.com
+      - "*.discord.com"
+      - discord.gg
+      - "*.discord.gg"
+      - discordapp.com
+      - "*.discordapp.com"
+      - discordapp.net
+      - "*.discordapp.net"
+      - discordmedia.com
+      - "*.discordmedia.com"
+      - discordcdn.com
+      - "*.discordcdn.com"
+      - discord.media
+      - "*.discord.media"
+      - discord.co
+      - "*.discord.co"
+      - discord.new
+      - "*.discord.new"
+      - discordactivities.com
+      - "*.discordactivities.com"
