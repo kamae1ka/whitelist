@@ -363,3 +363,8 @@ app:
       - "*.discord.new"
       - discordactivities.com
       - "*.discordactivities.com"
+  userside:
+    # UserSide: demo/apex через VPN; IPv4 доступен, IPv6-AAAA подавлен в dnsmasq
+    domains:
+      - userside.eu
+      - "*.userside.eu"
