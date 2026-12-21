@@ -102,6 +102,7 @@
 *.twitter.com
 *.twttr.com
 *.twvid.com
+*.userside.eu
 *.whatsapp.com
 *.whatsapp.net
 *.workplace.com
@@ -279,6 +280,7 @@ twttr.net
 twvid.com
 tx.me
 usercontent.dev
+userside.eu
 vine.co
 wa.me
 whatsapp.biz
